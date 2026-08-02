@@ -28,7 +28,7 @@ The system follows a modular architecture:
 - **LLM Factory** → Routes the prompt, context, and dynamic API key to the correct client.
 - **Ollama / Claude** → The selected provider executes the generation and returns the response.
 
-![System Overview](docs/images/system-overview.JPEG)
+![System Overview](docs/images/system-overview.jpeg)
 
 ## Installation
 
@@ -141,7 +141,7 @@ The assistant utilizes specialized prompts and parameters depending on the activ
 ## Screenshots
 
 ### Chat Interface & Artifact Viewer
-![Chat Interface](docs/images/chat-interface.JPEG)
+![Chat Interface](docs/images/chat-interface.png)
 
 
 ## Troubleshooting

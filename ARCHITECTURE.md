@@ -113,7 +113,7 @@ lenny-growth-assistant/
 
 ## 11. Sequence diagram
 
-![System Overview](docs/images/system-overview.JPEG)
+![System Overview](docs/images/system-overview.jpeg)
 
 The high-level request sequence is:
 `User` → `Frontend` → `FastAPI` → `LLM Factory` → `Ollama OR Claude` → `Response`

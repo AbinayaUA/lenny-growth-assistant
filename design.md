@@ -109,7 +109,7 @@ The application features a dedicated LLM Provider selector directly in the chat 
 
 ## Application Flow
 
-![System Overview](docs/images/system-overview.JPEG)
+![System Overview](docs/images/system-overview.jpeg)
 
 This architecture also reflects the overall user experience. User interactions originate in the frontend, are routed through FastAPI, enriched with transcript context via the RAG pipeline, and rendered back as chat responses or artifacts.
  
